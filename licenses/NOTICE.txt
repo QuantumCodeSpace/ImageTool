@@ -1,0 +1,14 @@
+ImageTool 1.1.0 / Windows x64
+This distribution uses unmodified dynamic libraries from PySide6 Essentials,
+Shiboken6 and Qt 6.12.1. Copyright The Qt Company Ltd and contributors.
+Distributed under GNU LGPL version 3 (see LGPL-3.0.txt and GPL-3.0.txt).
+You may replace the shared libraries in _internal with compatible modified
+libraries. Reverse engineering for debugging such modifications is allowed.
+Library sources and build materials:
+https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.1-src/
+https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/
+https://code.qt.io/cgit/pyside/pyside-setup.git/tag/?h=v6.12.1
+https://code.qt.io/cgit/qt/qtbase.git/tag/?h=v6.12.1
+CPython 3.12.13, Python Software Foundation (see PYTHON.txt).
+PyInstaller bootloader (see PyInstaller.txt for the distribution exception).
+Pillow 13.0.0 and bundled image libraries (see Pillow.txt).
